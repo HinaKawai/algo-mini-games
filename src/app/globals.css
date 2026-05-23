@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap');
+
+:root {
+  /* Van Gogh "Night Sky" Dark Theme */
+  --bg-color: #020617; /* Very dark slate, almost black */
+  --text-primary: #f8fafc; /* White/slate text for contrast */
+  --text-secondary: #94a3b8; /* Muted text */
+  --accent-color: #0284c7; 
+  --accent-hover: #38bdf8;
+  --glass-bg: rgba(30, 41, 59, 0.6); /* Lighter slate to stand out from background */
+  --glass-border: rgba(255, 255, 255, 0.15); /* More distinct white border */
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5); /* Deeper shadow for dark mode */
+  --gradient-primary: linear-gradient(135deg, #0284c7 0%, #d97706 100%);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  /* Very subtle starry background texture */
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+::selection {
+  background-color: rgba(245, 158, 11, 0.3); /* Subtle yellow selection */
+}
+
+/* Reusable Glassmorphism utilities */
+.glass-panel {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+}

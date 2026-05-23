@@ -1,0 +1,186 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.status {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #d97706;
+  /* Sunflower gold */
+  min-height: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--text-primary);
+  color: var(--bg-color);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.boardWrapper {
+  max-width: 100vw;
+  overflow-x: auto;
+  padding: 0 1rem 1rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.board {
+  display: inline-grid;
+  gap: 4px;
+  padding: 1rem;
+  background: #172554;
+  /* Deep Starry Night Blue */
+  border: 1px solid rgba(2, 132, 199, 0.5);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 0.8s ease-out backwards;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+.cellHidden {
+  background-color: rgba(255, 255, 255, 0.1);
+  /* Dark, blending with background */
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.3);
+  color: white;
+  /* Make flag emoji visible */
+}
+
+.cellHidden:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  /* Slightly bright on hover */
+}
+
+.cellRevealed {
+  background-color: #1e3a8a;
+  /* Rich vibrant blue for the painted night sky */
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.cellMine {
+  background-color: #facc15;
+  /* Bright glowing star yellow */
+  color: #0f172a;
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.6);
+  /* Star glow */
+}
+
+/* Colors for numbers (Van Gogh Palette: adjusted for dark blue background) */
+.num1 {
+  color: #93c5fd;
+}
+
+/* Light Blue */
+.num2 {
+  color: #34d399;
+}
+
+/* Mint Green */
+.num3 {
+  color: #fcd34d;
+}
+
+/* Light Gold */
+.num4 {
+  color: #fca5a5;
+}
+
+/* Light Red */
+.num5 {
+  color: #c084fc;
+}
+
+/* Purple */
+.num6 {
+  color: #fbcfe8;
+}
+
+/* Pink */
+.num7 {
+  color: #ffffff;
+}
+
+.num8 {
+  color: #ffffff;
+}
+
+.backLink {
+  margin-top: 3rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: var(--text-primary);
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
